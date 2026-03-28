@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Press+Start+2P&display=swap');
+
+@theme {
+  --color-cream: #FFF8F0;
+  --color-coral: #FF9E9E;
+  --color-mint: #A8E6CF;
+  --color-peach: #FFD3B6;
+  --color-soft-gray: #4A4A4A;
+  --color-soft-green: #95E1D3;
+  --color-soft-yellow: #FFD93D;
+  --color-soft-red: #FF8B94;
+  
+  --font-pixel: "Press Start 2P", monospace;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  color: var(--color-soft-gray);
+  background: var(--color-cream);
+  font-family: var(--font-sans);
+}
+
+@layer components {
+  .pixel-border {
+    border: 2px solid var(--color-soft-gray);
+    box-shadow: 4px 4px 0px #4A4A4A;
+  }
+  
+  .pixel-border-sm {
+    border: 2px solid var(--color-soft-gray);
+    box-shadow: 2px 2px 0px #4A4A4A;
+  }
+  
+  .pixel-btn {
+    padding: 0.75rem 1.5rem;
+    background-color: var(--color-coral);
+    color: white;
+    font-weight: 500;
+    transition: all 0.2s;
+    border: 2px solid var(--color-soft-gray);
+    border-radius: 0.25rem;
+    box-shadow: 4px 4px 0px #4A4A4A;
+  }
+  
+  .pixel-btn:hover {
+    transform: translate(1px, 1px);
+    box-shadow: 2px 2px 0px #4A4A4A;
+  }
+  
+  .pixel-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px #4A4A4A;
+  }
+  
+  .pixel-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 2px solid var(--color-soft-gray);
+    box-shadow: 4px 4px 0px #4A4A4A;
+  }
+  
+  .pixel-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: var(--color-cream);
+    border: 2px solid var(--color-soft-gray);
+    border-radius: 0.25rem;
+    box-shadow: 2px 2px 0px #4A4A4A;
+  }
+  
+  .pixel-input:focus {
+    outline: none;
+    ring: 2px;
+    ring-color: var(--color-coral);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF8F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF9E9E;
+  border: 2px solid #4A4A4A;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF8B94;
+}
+
+/* Selection color */
+::selection {
+  background: #FF9E9E;
+  color: white;
+}
